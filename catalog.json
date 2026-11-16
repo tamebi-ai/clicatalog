@@ -1,5 +1,16 @@
 [
   {
+    "name": "MiniMax H3 Image PE",
+    "family": "minimax",
+    "params_b": 27.357,
+    "layers": 64,
+    "num_q_heads": 24,
+    "num_kv_heads": 4,
+    "head_dim": 256,
+    "default_ctx_len": 262144,
+    "release_date": "2026-11"
+  },
+  {
     "name": "Kimi K3.1 Pro",
     "family": "kimi",
     "params_b": 2780.11,
@@ -1010,17 +1021,6 @@
     "head_dim": 112,
     "default_ctx_len": 131072,
     "release_date": "2025-07"
-  },
-  {
-    "name": "MiniMax M1 80k",
-    "family": "minimax",
-    "params_b": 456.09,
-    "layers": 80,
-    "num_q_heads": 64,
-    "num_kv_heads": 8,
-    "head_dim": 128,
-    "default_ctx_len": 10240000,
-    "release_date": "2025-06"
   },
   {
     "name": "Kimi VL A3B Thinking 2506",
