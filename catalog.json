@@ -473,28 +473,6 @@
     "release_date": "2026-08"
   },
   {
-    "name": "Bolmo 1B Stage1",
-    "family": "olmo",
-    "params_b": 1.469,
-    "layers": 16,
-    "num_q_heads": 16,
-    "num_kv_heads": 16,
-    "head_dim": 128,
-    "default_ctx_len": 4096,
-    "release_date": "2026-08"
-  },
-  {
-    "name": "Bolmo 7B Stage1",
-    "family": "olmo",
-    "params_b": 7.633,
-    "layers": 32,
-    "num_q_heads": 32,
-    "num_kv_heads": 32,
-    "head_dim": 128,
-    "default_ctx_len": 65536,
-    "release_date": "2026-08"
-  },
-  {
     "name": "Shieldstral 1.0 3B",
     "family": "mistral",
     "params_b": 3.849,
