@@ -1,5 +1,27 @@
 [
   {
+    "name": "Qwen4 35B A3B",
+    "family": "qwen",
+    "params_b": 56.823,
+    "layers": 40,
+    "num_q_heads": 16,
+    "num_kv_heads": 2,
+    "head_dim": 256,
+    "default_ctx_len": 1048576,
+    "release_date": "2026-12"
+  },
+  {
+    "name": "Molmo3 8B",
+    "family": "olmo",
+    "params_b": 8.695,
+    "layers": 36,
+    "num_q_heads": 32,
+    "num_kv_heads": 8,
+    "head_dim": 128,
+    "default_ctx_len": 16384,
+    "release_date": "2026-12"
+  },
+  {
     "name": "MiniMax H3 Image PE",
     "family": "minimax",
     "params_b": 27.357,
@@ -19,6 +41,127 @@
     "num_kv_heads": 96,
     "head_dim": 74,
     "default_ctx_len": 1048576,
+    "release_date": "2026-11"
+  },
+  {
+    "name": "molmoweb2 4B",
+    "family": "olmo",
+    "params_b": 4.539,
+    "layers": 32,
+    "num_q_heads": 16,
+    "num_kv_heads": 4,
+    "head_dim": 256,
+    "default_ctx_len": 262144,
+    "release_date": "2026-11"
+  },
+  {
+    "name": "molmoweb2 9B",
+    "family": "olmo",
+    "params_b": 9.41,
+    "layers": 32,
+    "num_q_heads": 16,
+    "num_kv_heads": 4,
+    "head_dim": 256,
+    "default_ctx_len": 262144,
+    "release_date": "2026-11"
+  },
+  {
+    "name": "molmoweb2 9B stage2",
+    "family": "olmo",
+    "params_b": 9.41,
+    "layers": 32,
+    "num_q_heads": 16,
+    "num_kv_heads": 4,
+    "head_dim": 256,
+    "default_ctx_len": 262144,
+    "release_date": "2026-11"
+  },
+  {
+    "name": "molmoweb2 9B stage1",
+    "family": "olmo",
+    "params_b": 9.41,
+    "layers": 32,
+    "num_q_heads": 16,
+    "num_kv_heads": 4,
+    "head_dim": 256,
+    "default_ctx_len": 262144,
+    "release_date": "2026-11"
+  },
+  {
+    "name": "DR Tulu2 4B",
+    "family": "olmo",
+    "params_b": 4.539,
+    "layers": 32,
+    "num_q_heads": 16,
+    "num_kv_heads": 4,
+    "head_dim": 256,
+    "default_ctx_len": 262144,
+    "release_date": "2026-11"
+  },
+  {
+    "name": "molmoweb2 4B stage2",
+    "family": "olmo",
+    "params_b": 5.175,
+    "layers": 32,
+    "num_q_heads": 16,
+    "num_kv_heads": 4,
+    "head_dim": 256,
+    "default_ctx_len": 262144,
+    "release_date": "2026-11"
+  },
+  {
+    "name": "molmoweb2 4B stage1",
+    "family": "olmo",
+    "params_b": 5.175,
+    "layers": 32,
+    "num_q_heads": 16,
+    "num_kv_heads": 4,
+    "head_dim": 256,
+    "default_ctx_len": 262144,
+    "release_date": "2026-11"
+  },
+  {
+    "name": "molmoweb2 27B stage2",
+    "family": "olmo",
+    "params_b": 0.003,
+    "layers": 64,
+    "num_q_heads": 24,
+    "num_kv_heads": 4,
+    "head_dim": 256,
+    "default_ctx_len": 262144,
+    "release_date": "2026-11"
+  },
+  {
+    "name": "molmoweb2 27B stage1",
+    "family": "olmo",
+    "params_b": 27.357,
+    "layers": 64,
+    "num_q_heads": 24,
+    "num_kv_heads": 4,
+    "head_dim": 256,
+    "default_ctx_len": 262144,
+    "release_date": "2026-11"
+  },
+  {
+    "name": "molmoweb2 27B",
+    "family": "olmo",
+    "params_b": 0.003,
+    "layers": 64,
+    "num_q_heads": 24,
+    "num_kv_heads": 4,
+    "head_dim": 256,
+    "default_ctx_len": 262144,
+    "release_date": "2026-11"
+  },
+  {
+    "name": "Molmo3 4B",
+    "family": "olmo",
+    "params_b": 4.876,
+    "layers": 36,
+    "num_q_heads": 32,
+    "num_kv_heads": 8,
+    "head_dim": 128,
+    "default_ctx_len": 16384,
     "release_date": "2026-11"
   },
   {
@@ -217,6 +360,17 @@
     "num_kv_heads": 64,
     "head_dim": 64,
     "default_ctx_len": 1048576,
+    "release_date": "2026-09"
+  },
+  {
+    "name": "cellgemma e4b",
+    "family": "gemma",
+    "params_b": 7.731,
+    "layers": 42,
+    "num_q_heads": 8,
+    "num_kv_heads": 2,
+    "head_dim": 256,
+    "default_ctx_len": 131072,
     "release_date": "2026-09"
   },
   {
@@ -429,50 +583,6 @@
     "release_date": "2026-08"
   },
   {
-    "name": "Llama 3 Blama 8B",
-    "family": "olmo",
-    "params_b": 8.251,
-    "layers": 32,
-    "num_q_heads": 32,
-    "num_kv_heads": 8,
-    "head_dim": 128,
-    "default_ctx_len": 8192,
-    "release_date": "2026-08"
-  },
-  {
-    "name": "Llama 3 Blama 8B Stage1",
-    "family": "olmo",
-    "params_b": 8.251,
-    "layers": 32,
-    "num_q_heads": 32,
-    "num_kv_heads": 8,
-    "head_dim": 128,
-    "default_ctx_len": 8192,
-    "release_date": "2026-08"
-  },
-  {
-    "name": "Bwen 8B",
-    "family": "olmo",
-    "params_b": 8.313,
-    "layers": 36,
-    "num_q_heads": 32,
-    "num_kv_heads": 8,
-    "head_dim": 128,
-    "default_ctx_len": 32768,
-    "release_date": "2026-08"
-  },
-  {
-    "name": "Bwen 8B Stage1",
-    "family": "olmo",
-    "params_b": 8.313,
-    "layers": 36,
-    "num_q_heads": 32,
-    "num_kv_heads": 8,
-    "head_dim": 128,
-    "default_ctx_len": 32768,
-    "release_date": "2026-08"
-  },
-  {
     "name": "Shieldstral 1.0 3B",
     "family": "mistral",
     "params_b": 3.849,
@@ -504,39 +614,6 @@
     "head_dim": 512,
     "default_ctx_len": 1048576,
     "release_date": "2026-07"
-  },
-  {
-    "name": "diffusiongemma 26B A4B it",
-    "family": "gemma",
-    "params_b": 25.824,
-    "layers": 30,
-    "num_q_heads": 16,
-    "num_kv_heads": 8,
-    "head_dim": 256,
-    "default_ctx_len": 262144,
-    "release_date": "2026-06"
-  },
-  {
-    "name": "gemma 4 12B it qat w4a16 ct",
-    "family": "gemma",
-    "params_b": 12.966,
-    "layers": 48,
-    "num_q_heads": 16,
-    "num_kv_heads": 8,
-    "head_dim": 256,
-    "default_ctx_len": 262144,
-    "release_date": "2026-06"
-  },
-  {
-    "name": "gemma 4 12B it qat q4 0 unquantized assistant",
-    "family": "gemma",
-    "params_b": 0.423,
-    "layers": 4,
-    "num_q_heads": 16,
-    "num_kv_heads": 8,
-    "head_dim": 256,
-    "default_ctx_len": 262144,
-    "release_date": "2026-06"
   },
   {
     "name": "Qwen3 ForcedAligner 0.6B hf",
@@ -834,17 +911,6 @@
     "head_dim": 128,
     "default_ctx_len": 196608,
     "release_date": "2026-02"
-  },
-  {
-    "name": "Mistral Small 4 119B 2603",
-    "family": "mistral",
-    "params_b": 119.401,
-    "layers": 36,
-    "num_q_heads": 32,
-    "num_kv_heads": 32,
-    "head_dim": 128,
-    "default_ctx_len": 1048576,
-    "release_date": "2026-01"
   },
   {
     "name": "GLM OCR",
