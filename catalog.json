@@ -11,6 +11,83 @@
     "release_date": "2026-12"
   },
   {
+    "name": "DeepSeek V4.1 Flash 1214",
+    "family": "deepseek",
+    "params_b": 763.205,
+    "layers": 40,
+    "num_q_heads": 64,
+    "num_kv_heads": 1,
+    "head_dim": 512,
+    "default_ctx_len": 1048576,
+    "release_date": "2026-12"
+  },
+  {
+    "name": "LitAgent Single SFT 9B lgb6a0 2n 12 04 2026",
+    "family": "olmo",
+    "params_b": 9.653,
+    "layers": 32,
+    "num_q_heads": 16,
+    "num_kv_heads": 4,
+    "head_dim": 256,
+    "default_ctx_len": 262144,
+    "release_date": "2026-12"
+  },
+  {
+    "name": "false negative filter",
+    "family": "olmo",
+    "params_b": 0.396,
+    "layers": 28,
+    "num_q_heads": 16,
+    "num_kv_heads": 16,
+    "head_dim": 64,
+    "default_ctx_len": 8192,
+    "release_date": "2026-12"
+  },
+  {
+    "name": "specter3 late",
+    "family": "olmo",
+    "params_b": 0.594,
+    "layers": 12,
+    "num_q_heads": 8,
+    "num_kv_heads": 2,
+    "head_dim": 256,
+    "default_ctx_len": 262144,
+    "release_date": "2026-12"
+  },
+  {
+    "name": "specter3 large",
+    "family": "olmo",
+    "params_b": 4.022,
+    "layers": 36,
+    "num_q_heads": 32,
+    "num_kv_heads": 8,
+    "head_dim": 128,
+    "default_ctx_len": 40960,
+    "release_date": "2026-12"
+  },
+  {
+    "name": "specter3 small",
+    "family": "olmo",
+    "params_b": 0.268,
+    "layers": 18,
+    "num_q_heads": 4,
+    "num_kv_heads": 1,
+    "head_dim": 256,
+    "default_ctx_len": 32768,
+    "release_date": "2026-12"
+  },
+  {
+    "name": "specter3 base",
+    "family": "olmo",
+    "params_b": 0.596,
+    "layers": 28,
+    "num_q_heads": 16,
+    "num_kv_heads": 8,
+    "head_dim": 128,
+    "default_ctx_len": 32768,
+    "release_date": "2026-12"
+  },
+  {
     "name": "Molmo3 8B",
     "family": "olmo",
     "params_b": 8.695,
@@ -118,50 +195,6 @@
     "num_kv_heads": 4,
     "head_dim": 256,
     "default_ctx_len": 262144,
-    "release_date": "2026-11"
-  },
-  {
-    "name": "molmoweb2 27B stage2",
-    "family": "olmo",
-    "params_b": 0.003,
-    "layers": 64,
-    "num_q_heads": 24,
-    "num_kv_heads": 4,
-    "head_dim": 256,
-    "default_ctx_len": 262144,
-    "release_date": "2026-11"
-  },
-  {
-    "name": "molmoweb2 27B stage1",
-    "family": "olmo",
-    "params_b": 27.357,
-    "layers": 64,
-    "num_q_heads": 24,
-    "num_kv_heads": 4,
-    "head_dim": 256,
-    "default_ctx_len": 262144,
-    "release_date": "2026-11"
-  },
-  {
-    "name": "molmoweb2 27B",
-    "family": "olmo",
-    "params_b": 0.003,
-    "layers": 64,
-    "num_q_heads": 24,
-    "num_kv_heads": 4,
-    "head_dim": 256,
-    "default_ctx_len": 262144,
-    "release_date": "2026-11"
-  },
-  {
-    "name": "Molmo3 4B",
-    "family": "olmo",
-    "params_b": 4.876,
-    "layers": 36,
-    "num_q_heads": 32,
-    "num_kv_heads": 8,
-    "head_dim": 128,
-    "default_ctx_len": 16384,
     "release_date": "2026-11"
   },
   {
@@ -734,17 +767,6 @@
     "num_kv_heads": 8,
     "head_dim": 256,
     "default_ctx_len": 262144,
-    "release_date": "2026-06"
-  },
-  {
-    "name": "dspark qwen3 14b block7",
-    "family": "deepseek",
-    "params_b": 3.416,
-    "layers": 5,
-    "num_q_heads": 40,
-    "num_kv_heads": 8,
-    "head_dim": 128,
-    "default_ctx_len": 40960,
     "release_date": "2026-06"
   },
   {
