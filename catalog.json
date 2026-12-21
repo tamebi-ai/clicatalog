@@ -1,5 +1,27 @@
 [
   {
+    "name": "NemoChonk Nano 95B A7B Preview",
+    "family": "mistral",
+    "params_b": 95.0,
+    "layers": 72,
+    "num_q_heads": 16,
+    "num_kv_heads": 1,
+    "head_dim": 256,
+    "default_ctx_len": 1048576,
+    "release_date": "2026-12"
+  },
+  {
+    "name": "NemoChonk Flash 422B A24B Preview",
+    "family": "mistral",
+    "params_b": 422.0,
+    "layers": 92,
+    "num_q_heads": 32,
+    "num_kv_heads": 1,
+    "head_dim": 256,
+    "default_ctx_len": 1048576,
+    "release_date": "2026-12"
+  },
+  {
     "name": "Qwen4 35B A3B",
     "family": "qwen",
     "params_b": 56.823,
@@ -19,6 +41,39 @@
     "num_kv_heads": 1,
     "head_dim": 512,
     "default_ctx_len": 1048576,
+    "release_date": "2026-12"
+  },
+  {
+    "name": "molmoweb2 2B stage2",
+    "family": "olmo",
+    "params_b": 2.722,
+    "layers": 24,
+    "num_q_heads": 8,
+    "num_kv_heads": 2,
+    "head_dim": 256,
+    "default_ctx_len": 262144,
+    "release_date": "2026-12"
+  },
+  {
+    "name": "molmoweb2 2B stage1",
+    "family": "olmo",
+    "params_b": 2.722,
+    "layers": 24,
+    "num_q_heads": 8,
+    "num_kv_heads": 2,
+    "head_dim": 256,
+    "default_ctx_len": 262144,
+    "release_date": "2026-12"
+  },
+  {
+    "name": "molmoweb2 2B",
+    "family": "olmo",
+    "params_b": 2.213,
+    "layers": 24,
+    "num_q_heads": 8,
+    "num_kv_heads": 2,
+    "head_dim": 256,
+    "default_ctx_len": 262144,
     "release_date": "2026-12"
   },
   {
@@ -135,61 +190,6 @@
     "name": "molmoweb2 9B",
     "family": "olmo",
     "params_b": 9.41,
-    "layers": 32,
-    "num_q_heads": 16,
-    "num_kv_heads": 4,
-    "head_dim": 256,
-    "default_ctx_len": 262144,
-    "release_date": "2026-11"
-  },
-  {
-    "name": "molmoweb2 9B stage2",
-    "family": "olmo",
-    "params_b": 9.41,
-    "layers": 32,
-    "num_q_heads": 16,
-    "num_kv_heads": 4,
-    "head_dim": 256,
-    "default_ctx_len": 262144,
-    "release_date": "2026-11"
-  },
-  {
-    "name": "molmoweb2 9B stage1",
-    "family": "olmo",
-    "params_b": 9.41,
-    "layers": 32,
-    "num_q_heads": 16,
-    "num_kv_heads": 4,
-    "head_dim": 256,
-    "default_ctx_len": 262144,
-    "release_date": "2026-11"
-  },
-  {
-    "name": "DR Tulu2 4B",
-    "family": "olmo",
-    "params_b": 4.539,
-    "layers": 32,
-    "num_q_heads": 16,
-    "num_kv_heads": 4,
-    "head_dim": 256,
-    "default_ctx_len": 262144,
-    "release_date": "2026-11"
-  },
-  {
-    "name": "molmoweb2 4B stage2",
-    "family": "olmo",
-    "params_b": 5.175,
-    "layers": 32,
-    "num_q_heads": 16,
-    "num_kv_heads": 4,
-    "head_dim": 256,
-    "default_ctx_len": 262144,
-    "release_date": "2026-11"
-  },
-  {
-    "name": "molmoweb2 4B stage1",
-    "family": "olmo",
-    "params_b": 5.175,
     "layers": 32,
     "num_q_heads": 16,
     "num_kv_heads": 4,
@@ -480,39 +480,6 @@
     "num_q_heads": 16,
     "num_kv_heads": 16,
     "head_dim": 72,
-    "default_ctx_len": 64,
-    "release_date": "2026-08"
-  },
-  {
-    "name": "tipsv1 l14",
-    "family": "gemma",
-    "params_b": 0.488,
-    "layers": 12,
-    "num_q_heads": 16,
-    "num_kv_heads": 16,
-    "head_dim": 64,
-    "default_ctx_len": 64,
-    "release_date": "2026-08"
-  },
-  {
-    "name": "tipsv1 b14",
-    "family": "gemma",
-    "params_b": 0.196,
-    "layers": 12,
-    "num_q_heads": 12,
-    "num_kv_heads": 12,
-    "head_dim": 64,
-    "default_ctx_len": 64,
-    "release_date": "2026-08"
-  },
-  {
-    "name": "tipsv1 s14",
-    "family": "gemma",
-    "params_b": 0.056,
-    "layers": 12,
-    "num_q_heads": 6,
-    "num_kv_heads": 6,
-    "head_dim": 64,
     "default_ctx_len": 64,
     "release_date": "2026-08"
   },
@@ -888,28 +855,6 @@
     "num_kv_heads": 8,
     "head_dim": 128,
     "default_ctx_len": 262144,
-    "release_date": "2026-03"
-  },
-  {
-    "name": "Mistral Small 4 119B 2603 eagle",
-    "family": "mistral",
-    "params_b": 119.0,
-    "layers": 2,
-    "num_q_heads": 32,
-    "num_kv_heads": 32,
-    "head_dim": 128,
-    "default_ctx_len": 1048576,
-    "release_date": "2026-03"
-  },
-  {
-    "name": "Mistral Small 4 119B 2603 NVFP4",
-    "family": "mistral",
-    "params_b": 119.0,
-    "layers": 36,
-    "num_q_heads": 32,
-    "num_kv_heads": 32,
-    "head_dim": 128,
-    "default_ctx_len": 1048576,
     "release_date": "2026-03"
   },
   {
